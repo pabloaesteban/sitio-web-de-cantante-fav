@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121212;
+    color: #F5F5F5;
+    font-family: Arial, Verdana, sans-serif;
+    font-size: 16px;
+}
+
+.encabezado {
+    background-color:  #B22222;
+    text-align: center;
+    padding: 40px;
+    border-bottom: 4px;
+    border-bottom-style: solid;
+    border-bottom-color: #D4AF37;
+}
+
+.titulo {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 72px;
+    letter-spacing: 14px;
+    color: #D4AF37;
+}
+
+.subtitulo {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    color: #F5F5F5;
+    margin-top: 6px;
+    font-style: italic;
+}
+
+.menu {
+    background-color: #1E1E1E;
+    border-bottom: 2px solid #B22222;
+}
+
+.tabla-nav {
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+.tabla-nav td {
+    padding: 0;
+}
+
+.tabla-nav a {
+    display: block;
+    color: #F5F5F5;
+    text-decoration: none;
+    padding: 14px;
+    font-size: 14px;
+    font-family: Verdana, Arial, sans-serif;
+}
+
+.tabla-nav a:hover {
+    color: #D4AF37;
+}
+
+.padre {
+    max-width: 900px;
+    margin: 40px;
+    padding: 20px;
+}
+
+.foto_santana {
+    width: 100%;
+    height: 420px;
+    border: 2px;
+    border-style: solid;
+    border-color: #D4AF37;
+    margin-bottom: 36px;
+}
+
+.foto_santana img {
+    width: 100%;
+    height: 100%;
+}
+
+.descripcion h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 32px;
+    color: #D4AF37;
+    margin-bottom: 18px;
+}
+
+.descripcion p {
+    margin-bottom: 16px;
+    color: #F5F5F5;
+}
+
+.boton_biografia {
+    background-color:  #B22222;
+    color: #F5F5F5;
+    text-decoration: none;
+    padding: 12px;
+    font-size: 15px;
+    font-family: Verdana, Arial, sans-serif;
+    border: 2px ;
+    border-style: solid;
+    border-color: #D4AF37;
+    margin-top: 20px;
+}
+
+.boton_biografia:hover {
+    background-color: #D4AF37;
+    color:  #121212;
+}
+
+.footer {
+    background-color: #1E1E1E;
+    border-top: 3px;
+    border-top-style: solid;
+    border-top-color: #B22222;
+    text-align: center;
+    padding: 24px;
+    color: #888;
+    font-size: 13px;
+    margin-top: 60px;
+}
+
+strong {
+    color: #D4AF37;
+}
